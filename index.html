@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visit Suwon — Royal Heritage &amp; Modern Culture Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">城</span>
+        <span class="brand-text">
+          <strong>Visit Suwon</strong>
+          <small data-i18n="brandSub">Gyeonggi-do, South Korea</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#attractions" data-i18n="navAttractions">Attractions</a>
+        <a href="#food" data-i18n="navFood">Food</a>
+        <a href="#itinerary" data-i18n="navItinerary">Itineraries</a>
+        <a href="#transport" data-i18n="navTransport">Transport</a>
+        <a href="#tips" data-i18n="navTips">Tips &amp; Korean</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Toggle language">
+          <span class="lang-pill active" data-lang="en">EN</span>
+          <span class="lang-pill" data-lang="ko">KR</span>
+        </button>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <div class="hero-badge" data-i18n="heroBadge">UNESCO World Heritage City • 30–50 min from Seoul</div>
+      <h1 data-i18n="heroTitle">Where Joseon Royal Heritage Meets Trendy Street Culture</h1>
+      <p class="hero-desc" data-i18n="heroDesc">
+        Walk along 18th-century fortress walls, sip specialty coffee in hanok-lined alleys, and taste Korea's most famous galbi and fried chicken—all in one unforgettable day trip from Seoul.
+      </p>
+      <div class="hero-cta">
+        <a href="#attractions" class="btn btn-primary" data-i18n="heroBtnExplore">Explore Attractions</a>
+        <a href="#itinerary" class="btn btn-secondary" data-i18n="heroBtnPlan">1-Day Courses</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <strong>1796</strong>
+          <span data-i18n="statYear">Hwaseong Fortress Built</span>
+        </div>
+        <div class="stat-item">
+          <strong>5.7 km</strong>
+          <span data-i18n="statWall">Scenic Fortress Wall Walk</span>
+        </div>
+        <div class="stat-item">
+          <strong>~40 min</strong>
+          <span data-i18n="statTrain">From Seoul by Train/Subway</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Attractions Section -->
+  <section class="section" id="attractions">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" data-i18n="attrEyebrow">Must-Visit Places</span>
+          <h2 data-i18n="attrTitle">Top Attractions in Suwon</h2>
+        </div>
+        <p class="section-lead" data-i18n="attrLead">
+          Filter by vibe or search for a spot. Click any card for opening hours, fees, and how to get there.
+        </p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-tabs" role="tablist" aria-label="Attraction categories">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filterAll">All</button>
+          <button type="button" class="filter-btn" data-filter="heritage" data-i18n="filterHeritage">Heritage</button>
+          <button type="button" class="filter-btn" data-filter="culture" data-i18n="filterCulture">Trendy &amp; Culture</button>
+          <button type="button" class="filter-btn" data-filter="nature" data-i18n="filterNature">Nature &amp; Views</button>
+        </div>
+
+        <div class="search-box">
+          <input type="search" id="attractionSearch" placeholder="Search places (e.g. Fortress, Library)..." aria-label="Search attractions" />
+        </div>
+      </div>
+
+      <div class="cards-grid" id="attractionsGrid">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Food Section -->
+  <section class="section section-alt" id="food">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" data-i18n="foodEyebrow">Local Flavors</span>
+          <h2 data-i18n="foodTitle">What to Eat in Suwon</h2>
+        </div>
+        <p class="section-lead" data-i18n="foodLead">
+          Suwon is famous across Korea for its royal-style marinated beef ribs and crispy whole-fried chicken.
+        </p>
+      </div>
+
+      <div class="food-grid" id="foodGrid">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Itinerary Section -->
+  <section class="section" id="itinerary">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" data-i18n="itinEyebrow">Curated Routes</span>
+          <h2 data-i18n="itinTitle">Recommended 1-Day Itineraries</h2>
+        </div>
+        <p class="section-lead" data-i18n="itinLead">
+          Pick a theme that matches your travel style and follow the step-by-step route.
+        </p>
+      </div>
+
+      <div class="itinerary-tabs" role="tablist" aria-label="Itinerary themes">
+        <button type="button" class="itin-tab active" data-route="classic" data-i18n="routeClassic">Royal Heritage &amp; Chicken</button>
+        <button type="button" class="itin-tab" data-route="trendy" data-i18n="routeTrendy">Cafes, Library &amp; Night View</button>
+      </div>
+
+      <div class="timeline" id="itineraryTimeline">
+        <!-- Populated by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Transport Section -->
+  <section class="section section-alt" id="transport">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" data-i18n="transEyebrow">Getting Here &amp; Around</span>
+          <h2 data-i18n="transTitle">Easy Transit from Seoul</h2>
+        </div>
+        <p class="section-lead" data-i18n="transLead">
+          No car needed. Suwon connects directly to Seoul via subway, KTX/ITX trains, and express buses.
+        </p>
+      </div>
+
+      <div class="transport-grid">
+        <article class="info-card">
+          <div class="info-icon">🚇</div>
+          <h3 data-i18n="transSubwayTitle">Subway (Line 1 &amp; Suin-Bundang)</h3>
+          <p data-i18n="transSubwayDesc">
+            Take <strong>Line 1</strong> from Seoul Station or Yongsan directly to <strong>Suwon Station</strong> (~50–60 min). From Gangnam, take the <strong>Shinbundang Line</strong> to Gwanggyo Jungang or transfer to the Suin-Bundang Line.
+          </p>
+          <span class="tag" data-i18n="transSubwayTag">T-money Card Accepted</span>
+        </article>
+
+        <article class="info-card">
+          <div class="info-icon">🚄</div>
+          <h3 data-i18n="transTrainTitle">KTX / ITX-Saemaeul / Mugunghwa</h3>
+          <p data-i18n="transTrainDesc">
+            From <strong>Seoul Station</strong> or <strong>Yongsan Station</strong>, regular trains reach Suwon Station in just <strong>30–35 minutes</strong>. Great if you want a reserved seat.
+          </p>
+          <span class="tag" data-i18n="transTrainTag">Fastest Option</span>
+        </article>
+
+        <article class="info-card">
+          <div class="info-icon">🚌</div>
+          <h3 data-i18n="transLocalTitle">Getting Around Suwon</h3>
+          <p data-i18n="transLocalDesc">
+            From Suwon Station, take a 10-minute bus or taxi (~₩6,000–8,000) to <strong>Hwaseong Haenggung Palace</strong>. Inside the fortress area, walking is best, or ride the <strong>Hwaseong Trolley</strong>.
+          </p>
+          <span class="tag" data-i18n="transLocalTag">Use Naver Map / KakaoMap</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips & Survival Korean Section -->
+  <section class="section" id="tips">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" data-i18n="tipsEyebrow">Traveler Essentials</span>
+          <h2 data-i18n="tipsTitle">Practical Tips &amp; Survival Korean</h2>
+        </div>
+        <p class="section-lead" data-i18n="tipsLead">
+          Click any Korean phrase below to copy it to your clipboard.
+        </p>
+      </div>
+
+      <div class="tips-layout">
+        <div class="phrases-box">
+          <h3 data-i18n="phrasesTitle">Useful Korean Phrases</h3>
+          <div class="phrases-list" id="phrasesList">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+
+        <div class="essentials-box">
+          <h3 data-i18n="essentialsTitle">Good to Know</h3>
+          <ul class="essentials-list">
+            <li>
+              <strong data-i18n="tipMapTitle">Maps &amp; Navigation</strong>
+              <span data-i18n="tipMapDesc">Google Maps has limited walking directions in Korea. Download <strong>Naver Map</strong> or <strong>KakaoMap</strong> (both support English).</span>
+            </li>
+            <li>
+              <strong data-i18n="tipPayTitle">Payments</strong>
+              <span data-i18n="tipPayDesc">Visa/Mastercard work almost everywhere. Keep a <strong>T-money card</strong> loaded with cash for subways and buses.</span>
+            </li>
+            <li>
+              <strong data-i18n="tipHelpTitle">24/7 Tourist Helpline</strong>
+              <span data-i18n="tipHelpDesc">Dial <strong>1330</strong> (free English/Japanese/Chinese support) for translation, directions, or travel help.</span>
+            </li>
+            <li>
+              <strong data-i18n="tipBestTitle">Best Time to Visit</strong>
+              <span data-i18n="tipBestDesc">Spring (cherry blossoms) and Autumn (foliage) are ideal. Stay until <strong>sunset</strong> to see Hwaseong Fortress lit up!</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Visit Suwon</strong>
+        <p data-i18n="footerNote">An independent travel guide for international visitors to Suwon, Gyeonggi-do.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#top" data-i18n="backToTop">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Attraction Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <div class="modal-badge" id="modalCategory"></div>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-korean" id="modalKorean"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+
+      <div class="modal-meta">
+        <div>
+          <strong data-i18n="modalHours">Hours</strong>
+          <span id="modalHours"></span>
+        </div>
+        <div>
+          <strong data-i18n="modalFee">Admission</strong>
+          <span id="modalFee"></span>
+        </div>
+        <div>
+          <strong data-i18n="modalTransit">How to Get There</strong>
+          <span id="modalTransit"></span>
+        </div>
+      </div>
+
+      <div class="modal-tip">
+        <strong data-i18n="modalTipLabel">Local Tip:</strong>
+        <span id="modalTip"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification for copy -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
